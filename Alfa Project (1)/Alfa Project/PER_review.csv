@@ -1,0 +1,16 @@
+﻿comment_id,entity,entity_type,confidence,review_note
+C0080,Alfa,PER,0.4564,Brand split between PER and ORG. Review Alfa Telecommunications as one organization.
+C0117,يورجتزويدي,PER,0.9437,Joined request words in a service reply. No evident person.
+C0125,آسيا,PER,0.964,Ambiguous address or wordplay. Check the original context.
+C0150,لبيدر,PER,0.5634,"Likely part of a Lebanese place name, Dahr el-Baidar."
+C0395,الفا,PER,0.603,Telecom brands in an Arabic hashtag. Check the spelling and entity boundaries.
+C0395,امتيسي,PER,0.7489,Telecom brands in an Arabic hashtag. Check the spelling and entity boundaries.
+C0416,بليزز,PER,0.5613,Elongated transliteration of please.
+C0446,جاكا,PER,0.4796,Data quantity in context. The same expression occurs twice.
+C0446,جاكا,PER,0.9014,Data quantity in context. The same expression occurs twice.
+C0470,Alfa,PER,0.9305,Alfa is the company in this English acknowledgement.
+C0018,bi alfa,PER,0.4822,Arabizi preposition and a brand in a product inquiry.
+C0041,Alfanet,PER,0.8834,Alfanet product name in a service reply.
+C0041,Alfanet,PER,0.9288,Alfanet product name in a service reply.
+C0048,btssteho,PER,0.5911,Arabizi verb in a complaint.
+C0055,Shuuu,PER,0.4949,Colloquial question written in Latin script.

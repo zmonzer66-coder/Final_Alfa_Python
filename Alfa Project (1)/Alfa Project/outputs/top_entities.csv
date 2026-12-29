@@ -1,0 +1,31 @@
+﻿entity_type,rank,entity,count
+PER,1,alfa,2
+PER,2,جاكا,2
+PER,3,alfanet,2
+PER,4,يورجتزويدي,1
+PER,5,آسيا,1
+PER,6,لبيدر,1
+PER,7,الفا,1
+PER,8,امتيسي,1
+PER,9,بليزز,1
+PER,10,bi alfa,1
+LOC,1,لبنان,10
+LOC,2,بلبنان,5
+LOC,3,بطرابلس,3
+LOC,4,بعلبك,3
+LOC,5,الهرمل,3
+LOC,6,النبطية,3
+LOC,7,شويفات,2
+LOC,8,عكار,2
+LOC,9,بالمنية,1
+LOC,10,البرندا,1
+ORG,1,alfa telecommunications,19
+ORG,2,ألفا,13
+ORG,3,alfa,9
+ORG,4,الفا,7
+ORG,5,mtc,4
+ORG,6,alfa stores,4
+ORG,7,alfa prepaid,2
+ORG,8,الالفا,2
+ORG,9,جوجل,2
+ORG,10,touch,1

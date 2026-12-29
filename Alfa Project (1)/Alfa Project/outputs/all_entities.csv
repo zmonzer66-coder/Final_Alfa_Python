@@ -1,0 +1,165 @@
+﻿comment_id,entity,entity_type,confidence
+C0002,شويفات,LOC,0.8555
+C0002,Touch,ORG,0.6591
+C0004,بالمنية,LOC,0.7331
+C0004,البرندا,LOC,0.9352
+C0004,المنية,LOC,0.7861
+C0004,وعكار,LOC,0.8995
+C0005,السعديات,LOC,0.726
+C0005,ألفا,ORG,0.9006
+C0015,الفا,ORG,0.9185
+C0015,الفا,ORG,0.9188
+C0022,بيصور,LOC,0.4903
+C0022,نيو كفرا,LOC,0.6036
+C0022,عاليه,LOC,0.9594
+C0023,عين دارة,LOC,0.5588
+C0025,حاصبيا,LOC,0.9545
+C0025,الماري,LOC,0.475
+C0027,عرمون,LOC,0.9611
+C0027,شحمايا,LOC,0.9584
+C0029,العبادية,LOC,0.9097
+C0029,ضهور العبادية,LOC,0.7796
+C0030,الشويفات,LOC,0.9794
+C0031,طرابلس,LOC,0.9937
+C0031,وابي سمراء,LOC,0.6347
+C0031,MTC,ORG,0.7039
+C0050,بأوروبا,LOC,0.9787
+C0050,بلبنان,LOC,0.9795
+C0080,Alfa,PER,0.4564
+C0080,Telecommunications,ORG,0.5223
+C0081,Alfa Telecommunications,ORG,0.9551
+C0082,Alfa Telecommunications,ORG,0.9534
+C0088,عكار,LOC,0.8281
+C0092,Alfa Telecommunications,ORG,0.9754
+C0096,لبنان,LOC,0.9966
+C0096,اثيوبيا,LOC,0.9829
+C0104,Routers,ORG,0.328
+C0117,يورجتزويدي,PER,0.9437
+C0125,آسيا,PER,0.964
+C0143,Alfa Telecommunications,ORG,0.9693
+C0144,Alfa Telecommunications,ORG,0.9713
+C0145,Alfa Store,ORG,0.8932
+C0147,ألفا,ORG,0.9133
+C0148,الفا,ORG,0.7813
+C0149,بيروت,LOC,0.9879
+C0149,ببيروت,LOC,0.9747
+C0150,لبيدر,PER,0.5634
+C0162,Alfa Telecommunications,ORG,0.9015
+C0172,Alfa Telecommunications,ORG,0.908
+C0173,ألفا,ORG,0.9292
+C0189,alfabooster,ORG,0.682
+C0198,لالا,ORG,0.6184
+C0199,ألفا,ORG,0.9582
+C0199,ألفا,ORG,0.9858
+C0200,Alfa Telecommunications,ORG,0.8871
+C0244,Alfa Booster,ORG,0.8816
+C0245,Alfa,ORG,0.8506
+C0253,ألفا,ORG,0.6586
+C0264,Alfa,ORG,0.9676
+C0276,Alfa,ORG,0.5397
+C0284,Alfa,ORG,0.9321
+C0298,Alfa Telecommunications,ORG,0.9421
+C0302,ألفا,ORG,0.9524
+C0323,لبنان,LOC,0.9968
+C0323,بالشرق الاوسط,LOC,0.9574
+C0332,ألفا,ORG,0.8248
+C0332,الفا,ORG,0.8971
+C0344,الفا,ORG,0.893
+C0362,Alfa Telecommunications,ORG,0.9626
+C0367,Alfa Telecommunications,ORG,0.8991
+C0381,Alfa Prepaid,ORG,0.9843
+C0381,Alfa Stores,ORG,0.7577
+C0385,mtc,ORG,0.9818
+C0388,بلبنان,LOC,0.9819
+C0389,بطرابلس,LOC,0.9825
+C0393,بعلبك,LOC,0.9804
+C0393,الهرمل,LOC,0.9531
+C0393,الهرمل,LOC,0.9558
+C0393,بعلبك,LOC,0.9858
+C0395,الفا,PER,0.603
+C0395,امتيسي,PER,0.7489
+C0405,النبطية,LOC,0.9397
+C0405,حاروف,LOC,0.8688
+C0405,النبطية,LOC,0.9466
+C0406,الالفا,ORG,0.5551
+C0410,صيدا,LOC,0.9932
+C0411,Alfa Telecommunications,ORG,0.9589
+C0416,بليزز,PER,0.5613
+C0437,لبنان,LOC,0.9973
+C0446,جاكا,PER,0.4796
+C0446,جاكا,PER,0.9014
+C0465,Alfa Telecommunications,ORG,0.9719
+C0465,لبنان,LOC,0.9951
+C0465,وشرق الاوسط,LOC,0.9692
+C0466,Alfa Telecommunications,ORG,0.9544
+C0467,Alfa Telecommunications,ORG,0.9098
+C0467,بابوسمراء,LOC,0.9129
+C0470,Alfa,PER,0.9305
+C0472,ألفا,ORG,0.935
+C0475,Alfa Telecommunications,ORG,0.9538
+C0480,قبرص,LOC,0.9924
+C0489,Alfa Prepaid,ORG,0.9646
+C0489,Alfa Stores,ORG,0.8746
+C0490,ألفا,ORG,0.9786
+C0490,ألفا,ORG,0.9632
+C0505,بلبنان,LOC,0.9636
+C0519,Alfa Telecommunications,ORG,0.7795
+C0523,انطلياس,LOC,0.9902
+C0531,Samsung,ORG,0.4135
+C0531,Alfa,ORG,0.6849
+C0532,الصين,LOC,0.9845
+C0533,الفا,ORG,0.757
+C0533,النبطية,LOC,0.877
+C0534,ألفا,ORG,0.9786
+C0534,ام تي سي,ORG,0.9838
+C0535,alfa,ORG,0.829
+C0535,الالفا,ORG,0.5081
+C0536,لبنان,LOC,0.9942
+C0541,النرويج,LOC,0.9925
+C0559,جوجل,ORG,0.6758
+C0560,جوجل,ORG,0.6082
+C0560,mbc222com,ORG,0.541
+C0561,زحلة,LOC,0.9913
+C0568,الفا,ORG,0.8956
+C0580,Alfa Telecommunications,ORG,0.9786
+C0581,Alfa stores,ORG,0.9784
+C0589,البداوي,LOC,0.6732
+C0598,لبنان,LOC,0.9974
+C0598,مصر,LOC,0.9967
+C0601,بطرابلس,LOC,0.9826
+C0636,بالكويت,LOC,0.9836
+C0636,اوريدو,ORG,0.9496
+C0638,تاتش,ORG,0.9684
+C0642,سامسونغ,ORG,0.9706
+C0657,بعبدا,LOC,0.7786
+C0663,بعلبك,LOC,0.9792
+C0663,الهرمل,LOC,0.9408
+C0663,صحرا,LOC,0.9224
+C0663,شويفات,LOC,0.9519
+C0663,حي السلم,LOC,0.6043
+C0676,بلبنان,LOC,0.9477
+C0692,Alfa Telecommunications,ORG,0.9629
+C0693,Alfa stores,ORG,0.9815
+C0712,بلبنان,LOC,0.9944
+C0714,فايسبوك,ORG,0.5864
+C0714,انستا,ORG,0.7672
+C0715,لبنان,LOC,0.9663
+C0733,ألفا,ORG,0.6681
+C0733,رينو,ORG,0.9006
+C0734,بطرابلس,LOC,0.9822
+C0734,عكار,LOC,0.9698
+C0770,alfa,ORG,0.7233
+C0772,لبنان,LOC,0.9961
+C0772,المتن,LOC,0.6472
+C0775,alfa,ORG,0.9713
+C0775,mtc,ORG,0.9701
+C0775,لبنان,LOC,0.9977
+C0775,alfa,ORG,0.9559
+C0775,mtc,ORG,0.9554
+C0775,لبنان,LOC,0.9955
+C0018,bi alfa,PER,0.4822
+C0041,Hello,LOC,0.2935
+C0041,Alfanet,PER,0.8834
+C0041,Alfanet,PER,0.9288
+C0048,btssteho,PER,0.5911
+C0055,Shuuu,PER,0.4949
