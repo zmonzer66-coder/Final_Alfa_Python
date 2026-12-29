@@ -1,0 +1,397 @@
+[
+    {
+        "image": "alfa_image_1.jpg",
+        "objects": [
+            {
+                "label": "stop sign",
+                "confidence": 0.9915,
+                "bbox": [
+                    507,
+                    910,
+                    564,
+                    962
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "center"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_10.jpg",
+        "objects": [
+            {
+                "label": "tie",
+                "confidence": 0.9889,
+                "bbox": [
+                    158,
+                    253,
+                    196,
+                    322
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9863,
+                "bbox": [
+                    69,
+                    153,
+                    633,
+                    976
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9861,
+                "bbox": [
+                    64,
+                    153,
+                    305,
+                    558
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "left"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_11.jpg",
+        "objects": []
+    },
+    {
+        "image": "alfa_image_12.jpg",
+        "objects": []
+    },
+    {
+        "image": "alfa_image_13.jpg",
+        "objects": []
+    },
+    {
+        "image": "alfa_image_14.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.9981,
+                "bbox": [
+                    76,
+                    661,
+                    247,
+                    891
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9967,
+                "bbox": [
+                    651,
+                    598,
+                    719,
+                    997
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9957,
+                "bbox": [
+                    0,
+                    600,
+                    77,
+                    879
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "left"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_15.jpg",
+        "objects": [
+            {
+                "label": "apple",
+                "confidence": 0.6518,
+                "bbox": [
+                    888,
+                    1467,
+                    978,
+                    1542
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "right"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_2.jpg",
+        "objects": []
+    },
+    {
+        "image": "alfa_image_3.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.9954,
+                "bbox": [
+                    514,
+                    461,
+                    1077,
+                    1487
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9923,
+                "bbox": [
+                    1,
+                    500,
+                    772,
+                    1531
+                ],
+                "color": "red",
+                "size": "large",
+                "position": "center"
+            },
+            {
+                "label": "handbag",
+                "confidence": 0.6234,
+                "bbox": [
+                    1,
+                    866,
+                    387,
+                    1502
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "left"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_4.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.997,
+                "bbox": [
+                    200,
+                    96,
+                    360,
+                    416
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9961,
+                "bbox": [
+                    538,
+                    122,
+                    837,
+                    742
+                ],
+                "color": "black",
+                "size": "medium",
+                "position": "center"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9949,
+                "bbox": [
+                    198,
+                    152,
+                    606,
+                    719
+                ],
+                "color": "black",
+                "size": "medium",
+                "position": "center"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_5.jpg",
+        "objects": [
+            {
+                "label": "dining table",
+                "confidence": 0.9187,
+                "bbox": [
+                    0,
+                    983,
+                    717,
+                    1261
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "center"
+            },
+            {
+                "label": "vase",
+                "confidence": 0.7214,
+                "bbox": [
+                    84,
+                    340,
+                    639,
+                    866
+                ],
+                "color": "red",
+                "size": "medium",
+                "position": "center"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_6.jpg",
+        "objects": [
+            {
+                "label": "car",
+                "confidence": 0.9929,
+                "bbox": [
+                    525,
+                    1144,
+                    577,
+                    1179
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "right"
+            },
+            {
+                "label": "car",
+                "confidence": 0.9919,
+                "bbox": [
+                    434,
+                    1121,
+                    476,
+                    1153
+                ],
+                "color": "black",
+                "size": "small",
+                "position": "center"
+            },
+            {
+                "label": "car",
+                "confidence": 0.9876,
+                "bbox": [
+                    230,
+                    1080,
+                    267,
+                    1104
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "center"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_7.jpg",
+        "objects": []
+    },
+    {
+        "image": "alfa_image_8.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.9986,
+                "bbox": [
+                    438,
+                    196,
+                    574,
+                    546
+                ],
+                "color": "gray",
+                "size": "small",
+                "position": "right"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9983,
+                "bbox": [
+                    44,
+                    365,
+                    334,
+                    846
+                ],
+                "color": "gray",
+                "size": "medium",
+                "position": "left"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9977,
+                "bbox": [
+                    255,
+                    172,
+                    442,
+                    534
+                ],
+                "color": "gray",
+                "size": "medium",
+                "position": "center"
+            }
+        ]
+    },
+    {
+        "image": "alfa_image_9.jpg",
+        "objects": [
+            {
+                "label": "person",
+                "confidence": 0.9324,
+                "bbox": [
+                    453,
+                    1084,
+                    472,
+                    1135
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "center"
+            },
+            {
+                "label": "person",
+                "confidence": 0.9186,
+                "bbox": [
+                    350,
+                    1078,
+                    369,
+                    1131
+                ],
+                "color": "black",
+                "size": "small",
+                "position": "center"
+            },
+            {
+                "label": "person",
+                "confidence": 0.903,
+                "bbox": [
+                    562,
+                    910,
+                    576,
+                    954
+                ],
+                "color": "red",
+                "size": "small",
+                "position": "right"
+            }
+        ]
+    }
+]
