@@ -4,23 +4,69 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 
-pipelines = [
-    ("Zahraa", ROOT / "zahraa", "run_zahraa_pipeline.py"),
-    ("Waed", ROOT / "waed", "run_pipeline.py"),
-]
 
-for name, folder, script in pipelines:
-    script_path = folder / script
+def find_pipeline(filename):
+    matches = list(ROOT.rglob(filename))
 
-    if not script_path.exists():
-        raise FileNotFoundError(f"Missing pipeline: {script_path}")
+    if len(matches) == 0:
+        raise FileNotFoundError(f"{filename} was not found.")
 
-    print(f"\n===== RUNNING {name.upper()} PIPELINE =====")
+    if len(matches) > 1:
+        raise RuntimeError(
+            f"More than one {filename} was found. "
+            "Please keep only one copy."
+        )
+
+    return matches[0]
+
+
+def run_pipeline(name, script, extra_args=None):
+    print(f"\n{'=' * 55}")
+    print(f"STARTING {name.upper()} PIPELINE")
+    print(f"{'=' * 55}\n")
+
+    command = [sys.executable, str(script)]
+
+    if extra_args:
+        command.extend(extra_args)
 
     subprocess.run(
-        [sys.executable, script],
-        cwd=folder,
+        command,
+        cwd=script.parent,
         check=True
     )
 
-print("\n===== FULL ALFA PIPELINE COMPLETED =====")
+    print(f"\n{name} pipeline completed successfully.")
+
+
+def main():
+    zahraa_script = find_pipeline("run_zahraa_pipeline.py")
+    waed_script = find_pipeline("run_pipeline.py")
+
+    run_pipeline(
+        "Zahraa",
+        zahraa_script
+    )
+
+    waed_folder = waed_script.parent
+    text_results = waed_folder / "outputs" / "text_results.csv"
+
+    if text_results.exists():
+        run_pipeline(
+            "Waed",
+            waed_script,
+            ["--report-only"]
+        )
+    else:
+        run_pipeline(
+            "Waed",
+            waed_script
+        )
+
+    print("\n" + "=" * 55)
+    print("FULL ALFA PROJECT PIPELINE COMPLETED SUCCESSFULLY")
+    print("=" * 55)
+
+
+if __name__ == "__main__":
+    main()
